@@ -1,19 +1,22 @@
 # IntelliJ
 .idea/
-out/
 *.iml
+out/
 
 # Build artifacts
 target/
-build/
 *.war
+*.class
 
-# Tomcat deploys
+# Tomcat
 webapps/
 
 # Logs
 *.log
 
-# System files
+# System junk
 .DS_Store
 Thumbs.db
+
+# Sensitive files
+application.properties
