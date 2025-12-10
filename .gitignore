@@ -1,4 +1,19 @@
-/build/
-/target/
-databases/SHOPPING_CART_ERD.mwb.bak
-src/application.properties
+# IntelliJ
+.idea/
+out/
+*.iml
+
+# Build artifacts
+target/
+build/
+*.war
+
+# Tomcat deploys
+webapps/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
