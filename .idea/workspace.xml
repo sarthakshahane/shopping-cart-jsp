@@ -11,6 +11,57 @@
   <component name="ChangeListManager">
     <list default="true" id="955a2976-e52b-419d-b9d6-2b521efaced8" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/adminHome.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/adminHome.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/adminStock.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/adminStock.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/adminViewProduct.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/adminViewProduct.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/cartDetails.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/cartDetails.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/header.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/header.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/index.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/index.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/orderDetails.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/orderDetails.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/payment.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/payment.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/shippedItems.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/shippedItems.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/unshippedItems.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/unshippedItems.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/updateProduct.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/updateProduct.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/userHome.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/userHome.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WebContent/userProfile.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/WebContent/userProfile.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/beans/CartBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/beans/CartBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/beans/DemandBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/beans/DemandBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/beans/OrderBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/beans/OrderBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/beans/OrderDetails.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/beans/OrderDetails.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/beans/ProductBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/beans/ProductBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/beans/TransactionBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/beans/TransactionBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/beans/UserBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/beans/UserBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/constants/IUserConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/constants/IUserConstants.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/CartService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/CartService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/DemandService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/DemandService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/OrderService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/OrderService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/ProductService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/ProductService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/TransService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/TransService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/UserService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/impl/CartServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/impl/CartServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/impl/DemandServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/impl/DemandServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/impl/OrderServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/impl/OrderServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/impl/ProductServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/impl/ProductServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/impl/TransServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/impl/TransServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/service/impl/UserServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/service/impl/UserServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/AddProductSrv.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/AddProductSrv.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/AddtoCart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/AddtoCart.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/FansMessage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/FansMessage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/LoginSrv.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/LoginSrv.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/LogoutSrv.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/LogoutSrv.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/OrderServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/OrderServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/RegisterSrv.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/RegisterSrv.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/RemoveProductSrv.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/RemoveProductSrv.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/ShipmentServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/ShipmentServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/ShowImage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/ShowImage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/UpdateProductSrv.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/UpdateProductSrv.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/srv/UpdateToCart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/srv/UpdateToCart.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/utility/DBUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/utility/DBUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/utility/IDUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/utility/IDUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/utility/JavaMailUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/utility/JavaMailUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/utility/MailMessage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/utility/MailMessage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/shashi/utility/TestMail.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/sarthak/utility/TestMail.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,27 +100,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;Tomcat Server.tomcat-shoping_cart.executor&quot;: &quot;Run&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/sarth/Desktop/shopping-cart&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Tomcat Server.tomcat-shoping_cart.executor": "Run",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/sarth/Desktop/shopping-cart/pom.xml",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="tomcat-shoping_cart" type="#com.intellij.j2ee.web.tomcat.TomcatRunConfigurationFactory" factoryName="Local" APPLICATION_SERVER_NAME="Tomcat 9.0.113" ALTERNATIVE_JRE_ENABLED="false">
       <option name="UPDATING_POLICY" value="restart-server" />
@@ -179,7 +230,16 @@
       <workItem from="1765360947073" duration="3451000" />
       <workItem from="1765379934469" duration="756000" />
       <workItem from="1765707808514" duration="614000" />
-      <workItem from="1765953780276" duration="32000" />
+      <workItem from="1765953780276" duration="740000" />
+      <workItem from="1765954538891" duration="655000" />
+      <workItem from="1767533530102" duration="236000" />
+      <workItem from="1767533779362" duration="293000" />
+      <workItem from="1767534619298" duration="397000" />
+      <workItem from="1767535029954" duration="36000" />
+      <workItem from="1767535104371" duration="36000" />
+      <workItem from="1767535150890" duration="5000" />
+      <workItem from="1767535295893" duration="206000" />
+      <workItem from="1767535527847" duration="560000" />
     </task>
     <servers />
   </component>
